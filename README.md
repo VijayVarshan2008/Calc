@@ -429,8 +429,7 @@ Publish the website in Localhost.
 ```
 
 ## OUTPUT:
-<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/f8968684-532e-453f-ac3a-8130eb88fd50" />
-
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/7c703036-3b13-426d-8be6-27eaf27deeef" />
 
 
 ## RESULT:
